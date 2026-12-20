@@ -17,7 +17,7 @@ const ALLOWED = new Set([
 ]);
 if (process.env.ALLOW_TEST_HOST) ALLOWED.add(process.env.ALLOW_TEST_HOST); // khusus tes lokal
 const PORT = Number(process.env.PORT || '10001');
-const TOKEN = process.env.RELAY_TOKEN || 'eyJhIjoiODgyZjhkNmQwMDZlZTk2NWU5ZWZhODgwOWJhODRiN2IiLCJ0IjoiMmYyYWYzZTAtMjAxYy00ZWUxLThiNGYtZjhlMjJjNGQzMmM5IiwicyI6IllUbG1OakE1WWpRdFpXRTFZaTAwTmpBekxUZzROREF0TlRJMFpXVXpOek01TkRSaU56QXlZbVE1T0RrdE9HWmxOUzAwWVRJeUxUbGtNbUl0TW1GbFpUWm1aVGt4TUROaiJ9';
+const TOKEN = process.env.RELAY_TOKEN || 'eyJhIjoiODgyZjhkNmQwMDZlZTk2NWU5ZWZhODgwOWJhODRiN2IiLCJ0IjoiMWUwNzdiZDUtZjEzZC00ZGFiLTk2NDMtZjgwMGQzNTY3YjYwIiwicyI6IlpHUmtNRGRrWmpRdE16WXpNaTAwWm1ZMUxXRTNZMll0Wm1ObFptRXhNalkxT0RjMiJ9';
 const MAX_CONN = Number(process.env.RELAY_MAX_CONN || '32');
 let activeConn = 0;
 const upgradeHits = new Map(); // ip -> [timestamps], rate limit upgrade
