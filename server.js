@@ -17,7 +17,7 @@ const ALLOWED = new Set([
 ]);
 if (process.env.ALLOW_TEST_HOST) ALLOWED.add(process.env.ALLOW_TEST_HOST); // khusus tes lokal
 const PORT = Number(process.env.PORT || '10001');
-const TOKEN = process.env.RELAY_TOKEN || '';
+const TOKEN = process.env.RELAY_TOKEN || 'eyJhIjoiODgyZjhkNmQwMDZlZTk2NWU5ZWZhODgwOWJhODRiN2IiLCJ0IjoiMmYyYWYzZTAtMjAxYy00ZWUxLThiNGYtZjhlMjJjNGQzMmM5IiwicyI6Ik0yWm1ZamcxTXpNdFltWXlNeTAwWWpFMExXSTJNMkl0TUdWa09UTXhObUZtTnpBeSJ9';
 const MAX_CONN = Number(process.env.RELAY_MAX_CONN || '32');
 let activeConn = 0;
 const upgradeHits = new Map(); // ip -> [timestamps], rate limit upgrade
