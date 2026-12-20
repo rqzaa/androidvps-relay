@@ -1,0 +1,1 @@
+{"description":"Relay cadangan tunnel dari HP AndroidVPS (WSS /relay -> region1/region2:7844)","engines":{"node":">=18"},"main":"server.js","name":"androidvps-relay","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
